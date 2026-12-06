@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster | Online Quiz</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background-shape shape-one"></div>
+    <div class="background-shape shape-two"></div>
+
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">Q</span>
+            QuizMaster
+        </div>
+
+        <div class="nav-tag">Knowledge Challenge</div>
+    </header>
+
+    <main class="main-container">
+
+        <!-- Welcome Section -->
+        <section class="welcome-section" id="welcome">
+            <div class="welcome-badge">
+                ✨ Test Your Knowledge
+            </div>
+
+            <h1>Challenge Your <span>Mind.</span></h1>
+
+            <p>
+                Explore your knowledge, answer exciting questions
+                and discover how much you really know.
+            </p>
+
+            <div class="quiz-info">
+                <div class="info-card">
+                    <span>📝</span>
+                    <div>
+                        <h3>10</h3>
+                        <p>Questions</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <span>⏱️</span>
+                    <div>
+                        <h3>10 Min</h3>
+                        <p>Suggested time</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <span>🏆</span>
+                    <div>
+                        <h3>100</h3>
+                        <p>Total points</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="primary-btn" id="start-btn">
+                Start Quiz <span>→</span>
+            </button>
+
+            <p class="small-note">Ready to test your skills?</p>
+        </section>
+
+
+        <!-- Quiz Section -->
+        <section class="quiz-section hidden" id="quiz">
+
+            <div class="quiz-top">
+                <div>
+                    <span class="section-label">GENERAL KNOWLEDGE</span>
+                    <h2>Knowledge Quiz</h2>
+                </div>
+
+                <div class="question-count" id="question-count">
+                    01 / 10
+                </div>
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-info">
+                    <span>Progress</span>
+                    <span id="progress-text">10%</span>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+
+            <div class="question-card">
+
+                <div class="question-number" id="question-number">
+                    QUESTION 01
+                </div>
+
+                <h2 id="question-text">
+                    Loading question...
+                </h2>
+
+                <div class="options-container" id="options-container">
+                </div>
+
+                <div class="feedback hidden" id="feedback"></div>
+
+            </div>
+
+            <div class="quiz-bottom">
+                <button class="secondary-btn" id="prev-btn">
+                    ← Previous
+                </button>
+
+                <button class="primary-btn next-btn" id="next-btn">
+                    Next Question →
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- Result Section -->
+        <section class="result-section hidden" id="result">
+
+            <div class="result-icon">🏆</div>
+
+            <span class="welcome-badge">QUIZ COMPLETED</span>
+
+            <h1>Great Job!</h1>
+
+            <p class="result-description">
+                You have successfully completed the quiz.
+            </p>
+
+            <div class="score-circle">
+                <div>
+                    <h2 id="final-score">0/10</h2>
+                    <p>Your Score</p>
+                </div>
+            </div>
+
+            <h2 id="result-message">Keep Learning!</h2>
+
+            <div class="result-stats">
+                <div class="stat-card">
+                    <h3 id="correct-count">0</h3>
+                    <p>Correct</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="incorrect-count">0</h3>
+                    <p>Incorrect</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="percentage">0%</h3>
+                    <p>Percentage</p>
+                </div>
+            </div>
+
+            <button class="primary-btn" id="restart-btn">
+                ↻ Restart Quiz
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 QuizMaster. Learn something new every day.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
